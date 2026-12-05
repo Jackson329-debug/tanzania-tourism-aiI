@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # API Key yako
-DEFAULT_API_KEY = "AQ.Ab8RN6LJf6ZPLCdSb-6sAlMQImvesc90v7D8GRdBeDK9NqhIcQ"
+DEFAULT_API_KEY ="AQ.Ab8RN6J2sXpDzpMGjo8cmJkZo_C27EymiYppMBCdaMUEP7VVsg"
 api_key = os.environ.get("GEMINI_API_KEY") or DEFAULT_API_KEY
 if not api_key:
     try:
